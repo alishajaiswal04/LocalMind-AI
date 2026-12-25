@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10131d">
+  <title>LocalMind AI</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">✦</div><div><strong>LocalMind</strong><small>YOUR PRIVATE AI</small></div></div>
+      <button class="new-chat" id="newChat">＋ <span>New conversation</span></button>
+      <div class="side-label">WORKSPACE</div>
+      <div class="side-item active">◉ <span>Chat</span></div>
+      <div class="side-item">◌ <span>Voice studio</span><em>SOON</em></div>
+      <div class="side-item">▤ <span>Knowledge</span><em>SOON</em></div>
+      <div class="side-bottom"><div class="connection-dot" id="connectionDot"></div><div><strong id="connectionText">Checking local AI…</strong><small id="modelText">Ollama connection</small></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div class="mobile-brand">✦ LocalMind</div><div class="privacy"><span>●</span> Runs on this device</div><button class="icon-btn" title="Settings">⚙</button></header>
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="welcome-orb">✦</div>
+          <p class="eyebrow">YOUR LOCAL AI COMPANION</p>
+          <h1>Think freely.<br><span>Stay curious.</span></h1>
+          <p class="subheading">A private space to learn, create and explore.<br>Your conversations stay on your computer.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Teach me a difficult concept from first principles."><b>◈</b><span><strong>Learn something</strong><small>Explain a difficult concept</small></span>↗</button>
+            <button class="suggestion" data-prompt="Help me plan a focused and realistic study session."><b>◷</b><span><strong>Plan my day</strong><small>Build a focused routine</small></span>↗</button>
+            <button class="suggestion" data-prompt="Help me brainstorm a useful AI project I can build locally."><b>✧</b><span><strong>Build an idea</strong><small>Explore a project concept</small></span>↗</button>
+            <button class="suggestion" data-prompt="Explain how retrieval-augmented generation works with a simple example."><b>⌘</b><span><strong>Understand AI</strong><small>Explore how AI works</small></span>↗</button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+
+          <div class="image-preview" id="imagePreview" hidden>
+            <img id="imagePreviewImg" alt="Selected image preview">
+            <div class="image-preview-info">
+              <span>Image attached</span>
+              <button type="button" id="removeImageButton" title="Remove image">✕</button>
+            </div>
+          </div>
+
+          <textarea
+            id="messageInput"
+            rows="1"
+            placeholder="Message LocalMind…"
+            aria-label="Message LocalMind"
+          ></textarea>
+
+          <div class="composer-actions">
+            <div class="left-actions">
+              <input
+                type="file"
+                id="imageInput"
+                accept="image/*"
+                hidden
+              >
+
+              <button
+                type="button"
+                class="attach-btn"
+                id="imageButton"
+                title="Upload an image"
+                aria-label="Upload an image"
+              >＋</button>
+
+              <span class="composer-note">
+                Upload or paste an image · Enter to send
+              </span>
+            </div>
+
+            <div class="action-buttons">
+              <button
+                type="button"
+                class="mic-btn"
+                id="micButton"
+                title="Voice input will be enabled in the next build step"
+              >♩</button>
+
+              <button
+                class="send-btn"
+                id="sendButton"
+                type="submit"
+                aria-label="Send message"
+              >↑</button>
+            </div>
+          </div>
+        </form>
+
+        <p class="footnote">
+          Local AI can make mistakes. Verify important information.
+          <span>Designed for offline use.</span>
+        </p>
+      </footer>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body></html>

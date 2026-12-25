@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Local database and user data
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
